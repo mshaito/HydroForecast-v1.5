@@ -2,6 +2,7 @@
 .env
 .env.*
 *.json
+!HydroForecast_sample_USGS_metadata.json
 *.pem
 *.key
 __pycache__/
